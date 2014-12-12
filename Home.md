@@ -10,4 +10,4 @@ We have developed a custom interface to the robot, that alows us to connect it t
 If you would like to work with the robot, great! Have a look at the [[Getting Started guide|Getting-Started]]
 
 ## Project Management
-GitHub provides an [issue tracker](../../issues), that we use to assign and keep track of tasks regarding the general system. For more specific code issues, we use the issue trackers of the individual code repositories.
+GitHub provides an [issue tracker](../issues), that we use to assign and keep track of tasks regarding the general system. For more specific code issues, we use the issue trackers of the individual code repositories.
