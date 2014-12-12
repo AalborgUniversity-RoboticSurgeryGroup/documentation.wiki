@@ -20,7 +20,7 @@ The two basic packages that you will need is:
 
 If you use the `wstool` to manage source repositories, download this .rosinstall file into your `src` folder by running this command (while located in `src`):
 
-    $ wget https://raw.githubusercontent.com/AalborgUniversity-RoboticSurgeryGroup/documentation/master/.rosinstall
+    $ wget https://raw.githubusercontent.com/AalborgUniversity-RoboticSurgeryGroup/documentation/getting_started/master/.rosinstall
 
 and then 
 
