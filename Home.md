@@ -5,3 +5,6 @@ In the Robotic Surgery Group (RSG), we are conducting research in assistive robo
 <img src="https://github.com/AalborgUniversity-RoboticSurgeryGroup/documentation/blob/master/images/davinci_patient_cart_1.jpg" alt="da Vinci patient cart" width= "200px" align="right"/>
 
 We have developed a custom interface to the robot, that alows us to connect it to the Robot Operating System (ROS). Although we have a working connection, this is a work in (constant) progress. All the code for the system is hosted here on GitHub.
+
+### Using the da Vinci system
+If you would like to work with the robot, great! Have a look at the [[Getting Started guide|Getting-Started]]
