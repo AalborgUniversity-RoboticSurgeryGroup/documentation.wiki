@@ -43,19 +43,32 @@ First, remember to source the setup file for your workspace:
 
     $ source <workspace>/devel/setup.bash
 
-The `davinci_bringup` package is the entry point for starting most sessions. It holds almost nothing more than launch scrips that will launch the right nodes in the right configuration. The `minimal.launch` script will launch only the very basic configuration.
+The `davinci_bringup` package is the entry point for starting most sessions. It holds almost nothing more than launch scrips that will launch the right nodes in the right configuration. The `driver.launch` script will launch the davinci driver and the position controllers.
 
-    $ roslaunch davinci_bringup minimal.launch
+    $ roslaunch davinci_bringup driver.launch
 
-Nothing exciting should happen other than you should now have a connection to the da Vinci. Have a look at the nodes running:
+Nothing exciting should happen other than you should now have a connection to the da Vinci. If the robot is not online, you should see an output looking like this:
+
+    [ INFO] [1424098059.320986632]: User input ip adress for Davinci robot at 172.26.12.32, port 41229
+    [ INFO] [1424098059.321443239]: Connecting to Davinci Robot...
+    [INFO] [WallTime: 1424098059.971972] Controller Spawner: Waiting for service controller_manager/load_controller
+    [INFO] [WallTime: 1424098059.975210] Controller Spawner: Waiting for service controller_manager/load_controller
+
+Have a look at the nodes running:
 
     $ rosnode list
 
 There is no control running, but you will get the state of the robot. Visualize it by running:
 
-    $ roslaunch davinci_description visualize.launch
+    $ roslaunch davinci_description visualize_in_rviz.launch
 
 You should now see a 3D model of the robot mimicking the state of the physical robot.
+
+If you do not have a connection to the robot you can try:
+
+    $ roslaunch davinci_description demo.launch
+
+This will show you the robot, and give you a GUI to manipulate the pose of the robot.
 
 ### What do I do now?
 The next thing to do is to make the robot move, this is done by starting controllers. The `davinci_driver` supports `ros_control`. More on this later.
