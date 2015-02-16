@@ -7,11 +7,10 @@ Things are ordered in a chronological increasing importance prioritized list. Me
 - [ ] Make UDP connection for robot state messages and setpoints between robot and ROS computer.
 - [ ] Setup an emergency stop system.
 - [x] Setup our new ROS server and mount it in the rack.
-- [ ] Implement the ROS stuff to interface with the video grabbers and run a stereo cam node.
+- [x] Implement the ROS stuff to interface with the video grabbers and run a stereo cam node.
 - [ ] Create a ROS GUI to turn motors on and of and read system errors.
 - [ ] Implement automatic start of the LabView computers.
-- [ ] Fix the units of the state messages and setpoints, so that the setpoints is in Amperes and the position is the radians angle of the motors.
-- [ ] Implement soft endstops in the sbRIOs.
+- [x] Implement soft endstops in the sbRIOs.
 - [ ] Design the interface box for the camera arm.
 
 ***
