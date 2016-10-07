@@ -13,14 +13,14 @@ All our code is hosted here on GitHub, so the first step is to clone the reposit
 
 Make sure that you have made yourself a catkin workspace for the code. Check [this guide](http://wiki.ros.org/catkin/Tutorials/create_a_workspace) out for details.
 
-The two basic packages that you will need is:
+The three basic packages that you will need are:
 + [davinci_bringup](https://github.com/AalborgUniversity-RoboticSurgeryGroup/davinci_bringup)
 + [davinci_driver](https://github.com/AalborgUniversity-RoboticSurgeryGroup/davinci_driver), and possibly
 + [davinci_description](https://github.com/AalborgUniversity-RoboticSurgeryGroup/davinci_description)
 
 If you use the `wstool` to manage source repositories, download this .rosinstall file into your `src` folder by running this command (while located in `src`):
 
-    $ wget https://raw.githubusercontent.com/AalborgUniversity-RoboticSurgeryGroup/documentation/getting_started/master/.rosinstall
+    $ wget https://raw.githubusercontent.com/AalborgUniversity-RoboticSurgeryGroup/documentation/master/getting_started/.rosinstall
 
 and then 
 
