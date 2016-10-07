@@ -32,6 +32,10 @@ Alternatively:
     $ git clone https://github.com/AalborgUniversity-RoboticSurgeryGroup/davinci_driver.git
     $ git clone https://github.com/AalborgUniversity-RoboticSurgeryGroup/davinci_description.git
 
+Install ROS dependencies:
+
+    $ rosdep install davinci_driver
+
 That is it! Now you have the source code. Next, make the code. In the root of the workspace, run:
 
     $ catkin_make
