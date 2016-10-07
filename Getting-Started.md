@@ -9,7 +9,7 @@ You can use your own laptop with ROS to connect to the robot, or you can get a l
 No matter whether you use the server or your laptop, the first thing to do is to get the ROS software installed. Next, we will verify that the installation works, and lastly, we will discuss where to go then and how you can contribute to the code base.
 
 ### Installing the basic software
-All our code is hosted here on GitHub, so the first step is to clone the repositories that you will need into a catkin workspace on your computer. We assume that you are using an [Ubuntu](http://www.ubuntu.com) Linux installation, and that you have managed to install ROS on it. If not, check out the [installation guide](http://wiki.ros.org/indigo/Installation/Ubuntu) from ROS.
+All our code is hosted here on GitHub, so the first step is to clone the repositories that you will need into a catkin workspace on your computer. We assume that you are using an [Ubuntu](http://www.ubuntu.com) Linux installation (We use Ubuntu 16.04), and that you have managed to install ROS on it (We use ROS Kinetic). If not, check out the [installation guide](http://wiki.ros.org/indigo/Installation/Ubuntu) from ROS.
 
 Make sure that you have made yourself a catkin workspace for the code. Check [this guide](http://wiki.ros.org/catkin/Tutorials/create_a_workspace) out for details.
 
